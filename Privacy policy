@@ -1,62 +1,263 @@
-Privacy Policy
-Last updated: July 23, 2024
+PRIVACY POLICY
 
-Your privacy is important to us. This Privacy Policy explains how Bookbreez ("we", "our", or "us"), operated by Asynchro, collects, uses, and discloses your information when you use our mobile application ("App").
+Last updated: December 31, 2026
 
-1. Information We Collect
-1.1 Personal Information
+This policy explains what information the Bookbreez app ("the App") collects,
+why, who can see it, and how to have it deleted. The App is operated by
+Asynchro ("we", "us").
 
-When you sign in to our App using your Google account, we collect your email address and user ID. This information is used to authenticate your account and provide you access to the App.
+In short:
 
-1.2 Usage Information
+- The App has no ads and no analytics, and we do not sell your information.
+- Your books, notes and loans are private. Friends and book clubs see only
+  what is described in section 4.
+- You can ask us to delete your account and your information at any time.
 
-We collect information about your usage of the App, including:
 
-The books you scan and add to your library
-The books you lend to others
-Reading status of your books
-Any other interactions with the App
-1.3 Device Information
+1. INFORMATION WE COLLECT
 
-We may collect information about your device, including:
+1.1 Your account
 
-Device type and model
-Operating system
-Unique device identifiers
-Mobile network information
-2. How We Use Your Information
-We use the information we collect to:
+You sign in with Google. Google gives us your email address, your name, a
+link to your profile picture, and an ID for your account. We never see your
+Google password.
 
-Provide and improve the App
-Personalize your experience
-Send notifications related to lending and reading statuses
-Maintain the security and integrity of the App
-Conduct analytics to understand how the App is used and improve its functionality
-3. Sharing Your Information
-We do not share your personal information with third parties except in the following circumstances:
+1.2 Your books
 
-With your consent
-To comply with legal obligations
-To protect and defend our rights and property
-To prevent or investigate possible wrongdoing in connection with the App
-With service providers who assist us in operating the App, provided they agree to keep your information confidential
-4. Data Security
-We implement appropriate security measures to protect your information from unauthorized access, alteration, disclosure, or destruction. However, no method of transmission over the internet or method of electronic storage is 100% secure. We strive to use commercially acceptable means to protect your personal information but cannot guarantee its absolute security.
+- The books you add to your library or wishlist, with details such as title,
+  author, ISBN, description, category and cover
+- Your reading status, current page, finish dates, star ratings and notes
+- Cover photos that you choose from your phone. The App makes a small copy
+  and uploads that. The copy can keep details your camera saved in the
+  photo, such as the phone model, the date and time and, if your phone
+  provides it, the location.
 
-5. Data Retention
-We retain your personal information for as long as necessary to provide the App and fulfill the purposes described in this Privacy Policy. We may also retain and use your information to comply with legal obligations, resolve disputes, and enforce our agreements.
+1.3 Books you lend
 
-6. Your Data Protection Rights
-You have the right to:
+- The name of the person who borrows a book, the dates, and when the book
+  came back
+- The borrower's phone number, if you pick them from your contacts
+- The borrower's account ID, if you pick them from your friends in the App
 
-Access, update, or delete your personal information
-Object to the processing of your personal information
-Request the restriction of processing your personal information
-Withdraw your consent at any time
-To exercise these rights, please contact us at keshavasilva@gmail.com.
+When you pick a contact, the App receives only the name and number of that
+one person. It cannot read the rest of your contacts. Please add other
+people's details only if they would be fine with it.
 
-7. Children's Privacy
-Our App is not intended for use by children under the age of 13. We do not knowingly collect personal information from children under 13. If we become aware that we have inadvertently received personal information from a child under 13, we will delete such information from our records.
+1.4 Friends and book clubs
 
-8. Changes to This Privacy Policy
-We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page. You are advised to review this Privacy
+These features are optional. If you use them, we store:
+
+- The name you choose, your invite code, your friends, and your privacy
+  choices
+- Friend requests, requests to borrow or return a book, and recommendations
+  with their notes
+- Your book clubs, their members, books, suggestions and votes, and the time
+  and place of meetings
+- Copies of what you choose to share (see section 4)
+
+1.5 Your phone
+
+- An installation ID, which Firebase, a Google service, gives to the App on
+  your phone so that notifications can reach it. If you use Friends, we save
+  this ID with your account.
+- Technical information that Google's services receive when the App connects
+  to them, such as your IP address, device type and operating system
+
+1.6 Information that stays on your phone
+
+Your yearly reading goal, daily reminder time, display choices and your
+agreement to this policy are saved on your phone, not in your account. Your
+goal leaves the phone only if you share it with friends. The App also keeps
+a copy of your books and loans on the phone so that it works offline. If you
+use your phone's own backup service, it may include this information.
+
+
+2. PERMISSIONS
+
+- Camera: to scan the barcode on a book. The App does not save or upload the
+  camera image.
+- Notifications: for loan, reading and meeting reminders, and for news from
+  friends and book clubs. You can turn these off in your phone's settings.
+
+The App does not ask for access to your contacts, location or microphone. To
+pick a photo or a contact, it opens your phone's own picker and receives only
+what you choose.
+
+
+3. HOW WE USE INFORMATION
+
+We use your information to:
+
+- Sign you in and keep your books available when you change phones
+- Look up book details
+- Keep track of loans and remind you about them
+- Run Friends and book clubs, if you use them
+- Send notifications
+- Keep the App secure, fix problems and answer your messages
+
+We do not use it for advertising or to build a profile of you.
+
+Where the law asks for a legal basis, we rely on: providing the App you
+signed up for; your consent, for optional things such as notifications and
+sharing with friends; our legitimate interest in keeping the App secure and
+working; and our legal obligations.
+
+
+4. WHAT OTHER USERS CAN SEE
+
+Nobody else can see your books through the App unless you use Friends or book
+clubs. Friends is off until you choose a name.
+
+4.1 People with your code
+
+Anyone signed in to the App who has your invite code can see the name you
+chose and send you a friend request. You can replace the code in Privacy.
+
+4.2 Friends
+
+Your friends see your name. There are four switches, and friends see each of
+these only while you have it switched on:
+
+- Reading now: the books you are reading and your page
+- Finished books: your latest 20, with finish dates and stars
+- Yearly goal: your goal and how many books you finished this year
+- Library: your books, and whether each one is available. Friends do not see
+  who borrowed a book.
+
+A friend also sees what you send them, such as a recommendation or a request.
+If you pick a friend as the borrower of a book, they are told about the loan
+and its return date.
+
+4.3 Book clubs
+
+All members of a club see each other's names, the club's books, suggestions,
+votes and meetings, and each other's progress in the club book. They see what
+else you are reading only if you switch that on for the club. Anyone with a
+club's code can join it, up to 30 people.
+
+4.4 Your controls
+
+In Privacy you can switch sharing off, or hide from one person. They then no
+longer see what you share, or your progress in your clubs, but they still see
+your name and what you sent them. You can also hide a single book from its
+page. A hidden book still counts towards the number of finished books in a
+shared goal.
+
+Friends and club members never see your notes, your wishlist or your email
+address, or a borrower's phone number. What you share contains an ID for your
+account, which the App uses to tell people apart. We cannot take back what
+someone has already seen or copied. A cover photo opens for anyone who has
+its link, and friends receive the link with a book you share.
+
+
+5. SERVICES THAT RECEIVE INFORMATION
+
+- Google Firebase and Google Sign-In: store and process the information in
+  section 1 for us, and deliver notifications. A notification can contain a
+  friend's or club's name and a book title.
+  https://firebase.google.com/support/privacy
+  https://policies.google.com/privacy
+- Google Books and Open Library: receive the title, author or barcode number
+  you look up, and your IP address. We do not send them your name, email
+  address or account ID.
+  https://policies.google.com/privacy
+  https://archive.org/about/terms
+- Websites that hold book covers: receive your IP address when the App loads
+  a cover. These are usually the services above.
+
+Some things leave the App only when you choose to send them:
+
+- Asking for a book back can open WhatsApp or your messages app, with the
+  borrower's number and a message filled in. You decide whether to send it.
+- Exporting your book list creates a file with your books, ratings, notes and
+  the names of current borrowers, but no phone numbers. You choose where it
+  goes.
+
+Those apps then handle the information under their own policies.
+
+We may also disclose information if the law requires it, or if it is needed
+to protect people's safety or rights or to investigate misuse of the App. We
+do not share it with anyone else without your consent.
+
+
+6. WHERE INFORMATION IS KEPT
+
+Our database is on Google's servers in the United States. Google may also
+process information in other countries. The laws there may differ from those
+where you live.
+
+
+7. SECURITY
+
+Information is encrypted while it travels between the App and Google's
+servers, and while it is stored there. Access rules on the server let you
+reach only your own books and loans, and let other people see only what
+section 4 describes. No system is completely secure, so we cannot promise
+that nothing will ever go wrong.
+
+
+8. HOW LONG WE KEEP INFORMATION
+
+We keep your information while you have an account, with these exceptions:
+
+- A borrower's phone number is deleted when you mark the book as returned.
+  The borrower's name and the dates stay in your lending history.
+- Removing a book deletes its details and your notes. Its past loans stay in
+  your lending history, and a cover photo you uploaded stays in storage,
+  until you ask us to delete them.
+- Switching off a kind of sharing deletes the copy your friends could see.
+- Requests and recommendations are deleted once they are dealt with or
+  dismissed, or when you or the other person turns Friends off.
+- Turning Friends off deletes your name, code, friends, requests and shared
+  copies, and takes you out of your clubs. Books you suggested and votes you
+  gave stay in the club with your account ID, but without your name.
+- Signing out removes your phone's installation ID from your account.
+  Signing out or uninstalling the App does not delete your account.
+
+If a friend lent you a book, the loan and your name are part of their lending
+history and stay in their account.
+
+We may keep information for longer if the law requires it. Deleted
+information can remain in Google's backup systems for a limited time.
+
+
+9. YOUR RIGHTS, AND DELETING YOUR ACCOUNT
+
+You can see and change most of your information in the App, and export your
+book list. You can also ask us to:
+
+- Give you a copy of your information
+- Correct it
+- Delete it
+- Limit how we use it, or stop using it for a certain purpose
+
+You can withdraw your consent at any time. This does not affect what happened
+before. Depending on where you live, you may also have the right to complain
+to your data protection authority.
+
+To delete your account, or to use any of these rights, email
+keshavasilva@gmail.com from the address you use to sign in. When you ask us
+to delete your account, we delete your sign-in details, books, loans, cover
+photos, and Friends and book club information.
+
+If someone saved your name or phone number in the App as a borrower, you can
+write to us at the same address.
+
+
+10. CHILDREN
+
+The App is not meant for children under 13, and we do not knowingly collect
+information from them. If you believe a child under 13 has given us
+information, write to us and we will delete it.
+
+
+11. CHANGES TO THIS POLICY
+
+When we change this policy, we post the new version on this page and change
+the date at the top. Please check this page from time to time.
+
+
+12. CONTACT
+
+Asynchro
+keshavasilva@gmail.com
