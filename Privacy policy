@@ -54,6 +54,9 @@ These features are optional. If you use them, we store:
 - Your book clubs, their members, books, suggestions and votes, and the time
   and place of meetings
 - Copies of what you choose to share (see section 4)
+- The people you block, and the reports you send us about other users. A
+  report holds your account ID, who and what it is about, a copy of the
+  reported text, the reason and what you write.
 
 1.5 Your phone
 
@@ -94,6 +97,7 @@ We use your information to:
 - Run Friends and book clubs, if you use them
 - Send notifications
 - Keep the App secure, fix problems and answer your messages
+- Check reports and act on content or people that break the community rules
 
 We do not use it for advertising or to build a profile of you.
 
@@ -148,6 +152,9 @@ address, or a borrower's phone number. What you share contains an ID for your
 account, which the App uses to tell people apart. We cannot take back what
 someone has already seen or copied. A cover photo opens for anyone who has
 its link, and friends receive the link with a book you share.
+
+You can block a person. They are then no longer your friend and can't send
+you anything. We don't tell them that you blocked or reported them.
 
 
 5. SERVICES THAT RECEIVE INFORMATION
@@ -213,6 +220,8 @@ We keep your information while you have an account, with these exceptions:
   gave stay in the club with your account ID, but without your name.
 - Signing out removes your phone's installation ID from your account.
   Signing out or uninstalling the App does not delete your account.
+- Reports are kept until we have dealt with them. Deleting an account also
+  deletes the reports from and about that person.
 
 If a friend lent you a book, the loan and your name are part of their lending
 history and stay in their account.
